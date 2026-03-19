@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Тест</title>
+</head>
+<body>
+    <h1 id="title">Привет!</h1>
+    <p>тут</p>
+    <p>типо</p>
+    <p>текст</p>
+    <a>Перейти</a>
+    <img src="https://picsum.photos/150/150?random=1">
+
+    <script>
+        // 1
+        document.getElementById('title').textContent = 'Добро пожаловать!';
+
+        // 2
+        alert('Слов: ' + document.getElementsByTagName('p').length);
+
+        // 3
+        let link = document.querySelector('a');
+        link.href = 'https://google.com';
+        link.target = '_blank';
+
+        // 4
+        let firstParagraph = document.querySelector('p');
+        firstParagraph.style.color = 'red';
+        firstParagraph.style.fontSize = '20px';
+
+        // 5
+        document.querySelector('img').src = 'https://picsum.photos/200/200?random=2';
+    </script>
+</body>
+</html>
